@@ -1,0 +1,1770 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEMO SOLAR LLP - अपने घर के लिए सोलर सिस्टम | UPNEDA Authorised Vendor Demo City</title>
+  <meta name="description" content="DEMO SOLAR LLP, Demo City - UPNEDA Authorised Vendor for Tata Solar, UTL Solar, and Waaree Solar. Get up to ₹1,08,000 subsidy under PM Surya Ghar Yojana. 123 Demo Street, Demo City.">
+  <meta name="keywords" content="DEMO SOLAR, DEMO SOLAR LLP, Solar Panel Demo City, Tata Solar, UTL Solar, Waaree Solar, PM Surya Ghar Yojana Subsidy, UPNEDA Vendor Demo City, Solar Inverter, Solar Battery">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230d8244'><path d='M12 7V3m0 18v-4m8-5h4M0 12h4m13.657-5.657l2.828-2.828M3.515 20.485l2.828-2.828M17.657 17.657l2.828 2.828M3.515 3.515l2.828 2.828M12 17a5 5 0 100-10 5 5 0 000 10z'/></svg>">
+
+  <!-- Google Fonts: Plus Jakarta Sans & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css?v=3.6">
+</head>
+<body>
+
+  <!-- Top Contact & Info Bar -->
+  <div class="top-bar" id="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-contact">
+        <a href="tel:0000000001" class="top-contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <span data-i18n="phone_label"><strong>0000000001</strong> / 0000000002</span>
+        </a>
+        <a href="mailto:demo@example.com" class="top-contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <span>demo@example.com</span>
+        </a>
+        <div class="top-contact-item d-none-mobile">
+          <i class="fa-solid fa-location-dot"></i>
+          <span data-i18n="top_address">123 Demo Street, Sample Nagar, Demo City</span>
+        </div>
+      </div>
+      
+      <div class="top-bar-actions">
+        <!-- Interactive Language Selector (Hindi / English Toggle) -->
+        <div class="language-dropdown" id="languageDropdown">
+          <button type="button" class="lang-btn" id="langSelectBtn" aria-label="Select Language">
+            <span class="flag-icon" id="currentFlag">🇮🇳</span>
+            <span id="currentLangText">हिन्दी</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <ul class="lang-menu" id="langMenu">
+            <li><a href="javascript:void(0)" class="lang-item active" data-lang="hi"><span class="flag-icon">🇮🇳</span> हिन्दी (Hindi)</a></li>
+            <li><a href="javascript:void(0)" class="lang-item" data-lang="en"><span class="flag-icon">🇬🇧</span> English</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Announcement Bar (PM Surya Ghar Subsidy Alert - Continuous Scrolling Ticker) -->
+  <div class="announcement-bar" id="announcementBar">
+    <div class="ticker-track">
+      <div class="ticker-item">
+        <span class="badge-subsidy" data-i18n="announcement_badge">PM SURYA GHAR YOJNA</span>
+        <span class="announcement-text" data-i18n-html="announcement_text">
+          सरकार दे रही है <strong>₹1,08,000* तक की सब्सिडी</strong> | <strong>UPNEDA अधिकृत विक्रेता</strong> — DEMO SOLAR LLP, डेमो सिटी
+        </span>
+        <a href="#calculator" class="announcement-btn"><span data-i18n="announcement_btn">सब्सिडी चेक करें</span> <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="ticker-item" aria-hidden="true">
+        <span class="badge-subsidy" data-i18n="announcement_badge">PM SURYA GHAR YOJNA</span>
+        <span class="announcement-text" data-i18n-html="announcement_text">
+          सरकार दे रही है <strong>₹1,08,000* तक की सब्सिडी</strong> | <strong>UPNEDA अधिकृत विक्रेता</strong> — DEMO SOLAR LLP, डेमो सिटी
+        </span>
+        <a href="#calculator" class="announcement-btn"><span data-i18n="announcement_btn">सब्सिडी चेक करें</span> <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="ticker-item" aria-hidden="true">
+        <span class="badge-subsidy" data-i18n="announcement_badge">PM SURYA GHAR YOJNA</span>
+        <span class="announcement-text" data-i18n-html="announcement_text">
+          सरकार दे रही है <strong>₹1,08,000* तक की सब्सिडी</strong> | <strong>UPNEDA अधिकृत विक्रेता</strong> — DEMO SOLAR LLP, डेमो सिटी
+        </span>
+        <a href="#calculator" class="announcement-btn"><span data-i18n="announcement_btn">सब्सिडी चेक करें</span> <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="ticker-item" aria-hidden="true">
+        <span class="badge-subsidy" data-i18n="announcement_badge">PM SURYA GHAR YOJNA</span>
+        <span class="announcement-text" data-i18n-html="announcement_text">
+          सरकार दे रही है <strong>₹1,08,000* तक की सब्सिडी</strong> | <strong>UPNEDA अधिकृत विक्रेता</strong> — DEMO SOLAR LLP, डेमो सिटी
+        </span>
+        <a href="#calculator" class="announcement-btn"><span data-i18n="announcement_btn">सब्सिडी चेक करें</span> <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header (Sticky Header) -->
+  <header class="main-header" id="mainHeader">
+    <div class="container header-container">
+      
+      <!-- Brand Logo (DEMO SOLAR LLP - Ultra-Sharp SVG Vector) -->
+      <a href="#hero" class="brand-logo" id="brandLogo" aria-label="DEMO SOLAR LLP">
+        <svg class="brand-logo-svg" viewBox="0 0 156 53" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DEMO SOLAR LLP Logo">
+          <!-- Sun & Solar Panel Emblem -->
+          <g transform="translate(2, 4)">
+            <circle cx="17" cy="14" r="6" fill="#f59e0b"/>
+            <circle cx="17" cy="14" r="4.2" fill="#fbbf24"/>
+            <polygon points="17,2 15.6,6 18.4,6" fill="#f59e0b"/>
+            <polygon points="6,8 10,9.5 8.5,11.8" fill="#f59e0b"/>
+            <polygon points="28,8 25.5,11.8 24,9.5" fill="#f59e0b"/>
+            <polygon points="7,20 31,17 27,31 2,31" fill="#0070ba" stroke="#ffffff" stroke-width="1.1" stroke-linejoin="round"/>
+            <line x1="14" y1="19.2" x2="9.5" y2="31" stroke="#ffffff" stroke-width="0.9"/>
+            <line x1="22.5" y1="18.1" x2="18.5" y2="31" stroke="#ffffff" stroke-width="0.9"/>
+            <line x1="5" y1="24.5" x2="29" y2="22.5" stroke="#ffffff" stroke-width="0.9"/>
+          </g>
+          <!-- DEMO in Deep Corporate Navy Blue -->
+          <text x="38" y="34" font-family="'Outfit', 'Montserrat', 'Segoe UI', sans-serif" font-size="35" font-weight="900" fill="#092544" letter-spacing="-0.5px">DEMO</text>
+          <!-- Subtitle: SOLAR LLP -->
+          <text x="39" y="49" font-family="'Outfit', 'Montserrat', 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#22c55e" textLength="110" lengthAdjust="spacing">SOLAR LLP</text>
+        </svg>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-navigation" id="mainNavigation" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#hero" class="nav-link active" data-i18n="nav_home">होम</a>
+          </li>
+          <li class="nav-item">
+            <a href="#products" class="nav-link" data-i18n="nav_products">हमारे उत्पाद</a>
+          </li>
+          <li class="nav-item">
+            <a href="#benefits" class="nav-link" data-i18n="nav_benefits">प्रमुख लाभ</a>
+          </li>
+          <li class="nav-item">
+            <a href="#calculator" class="nav-link" data-i18n="nav_calculator">सब्सिडी कैलकुलेटर</a>
+          </li>
+          <li class="nav-item">
+            <a href="#projects-gallery" class="nav-link" data-i18n="projects_title">प्रोजेक्ट्स</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link" data-i18n="nav_about">हमारे बारे में</a>
+          </li>
+          <li class="nav-item">
+            <a href="#certifications" class="nav-link" data-i18n="nav_certifications">प्रमाणपत्र व मान्यता</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link" data-i18n="nav_contact">संपर्क करें</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Right Header Actions -->
+      <div class="header-actions">
+        <a href="https://wa.me/910000000001?text=Namaste%20Demo%20Solar,%20mujhe%20solar%20system%20ke%20bare%20me%20jankari%20chahiye." target="_blank" class="icon-btn wa-header-btn" aria-label="WhatsApp Contact" title="WhatsApp 0000000001">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a href="tel:0000000001" class="btn btn-call-cta">
+          <i class="fa-solid fa-phone"></i> 0000000001
+        </a>
+        <a href="#calculator" class="btn btn-primary btn-services" id="headerCtaBtn">
+          <span data-i18n="nav_quote_btn">फ्री कोटेशन</span> <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <button class="mobile-toggle" id="mobileMenuToggle" aria-label="Toggle Mobile Menu">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer-overlay" id="mobileDrawerOverlay"></div>
+  <aside class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-drawer-header">
+      <div class="mobile-brand">
+        <span class="brand-text">DEMO SOLAR LLP</span>
+      </div>
+      <button class="drawer-close-btn" id="closeMobileDrawer" aria-label="Close menu">&times;</button>
+    </div>
+    <div class="mobile-drawer-body">
+      <!-- Mobile Language Switcher -->
+      <div class="mobile-lang-box">
+        <span class="mobile-lang-title"><i class="fa-solid fa-globe"></i> भाषा / Language</span>
+        <div class="mobile-lang-options">
+          <button type="button" class="btn-m-lang active" data-lang="hi"><span class="flag-icon">🇮🇳</span> हिन्दी</button>
+          <button type="button" class="btn-m-lang" data-lang="en"><span class="flag-icon">🇬🇧</span> English</button>
+        </div>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#hero" class="mobile-link" data-i18n="nav_home">होम</a></li>
+        <li><a href="#products" class="mobile-link" data-i18n="nav_products">हमारे उत्पाद (Products)</a></li>
+        <li><a href="#benefits" class="mobile-link" data-i18n="nav_benefits">प्रमुख लाभ (Key Benefits)</a></li>
+        <li><a href="#calculator" class="mobile-link" data-i18n="nav_calculator">सब्सिडी कैलकुलेटर (₹1,08,000)</a></li>
+        <li><a href="#projects-gallery" class="mobile-link" data-i18n="projects_title">प्रोजेक्ट्स (Projects Gallery)</a></li>
+        <li><a href="#about" class="mobile-link" data-i18n="nav_about">हमारे बारे में (About Us)</a></li>
+        <li><a href="#certifications" class="mobile-link" data-i18n="nav_certifications">प्रमाणपत्र (Certifications)</a></li>
+        <li><a href="#contact" class="mobile-link" data-i18n="nav_contact">संपर्क करें (Contact Demo City Office)</a></li>
+      </ul>
+      <div class="mobile-contact-info">
+        <p><i class="fa-solid fa-phone"></i> 0000000001 / 0000000002</p>
+        <p><i class="fa-solid fa-envelope"></i> demo@example.com</p>
+        <p><i class="fa-solid fa-location-dot"></i> 123 Demo Street, Sample Nagar, Demo City</p>
+        <a href="https://wa.me/910000000001" target="_blank" class="btn btn-primary btn-block" data-i18n="drawer_contact_btn">WhatsApp पर संपर्क करें</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <!-- Ambient Sunray Watermark Background -->
+    <div class="hero-sun-watermark" aria-hidden="true">
+      <svg viewBox="0 0 500 500" fill="none">
+        <circle cx="250" cy="250" r="100" stroke="#0d8244" stroke-width="1.5" stroke-dasharray="8 8" opacity="0.18"/>
+        <circle cx="250" cy="250" r="65" stroke="#0d8244" stroke-width="2.5" opacity="0.2"/>
+        <g stroke="#0d8244" stroke-width="2" opacity="0.2">
+          <line x1="250" y1="20" x2="250" y2="120" />
+          <line x1="250" y1="380" x2="250" y2="480" />
+          <line x1="20" y1="250" x2="120" y2="250" />
+          <line x1="380" y1="250" x2="480" y2="250" />
+        </g>
+      </svg>
+    </div>
+
+    <!-- Green Angular Accent Shape behind image -->
+    <div class="hero-green-polygon-bg" aria-hidden="true"></div>
+
+    <div class="container hero-container">
+      <!-- Left Content Column -->
+      <div class="hero-content">
+        
+        <!-- UPNEDA Authorised Vendor Badge -->
+        <div class="hero-upneda-badge">
+          <div class="upneda-logo-icon">
+            <i class="fa-solid fa-certificate"></i>
+          </div>
+          <div>
+            <strong data-i18n="upneda_title">UPNEDA AUTHORISED VENDOR</strong>
+            <span data-i18n="upneda_sub">उत्तर प्रदेश नवीन एवं नवीकरणीय ऊर्जा विकास एजेंसी द्वारा अधिकृत विक्रेता</span>
+          </div>
+        </div>
+
+        <div class="hero-eyebrow">
+          <span class="pulsing-circle"></span>
+          <span data-i18n="hero_eyebrow">Clean Energy | Bright Future • Go Solar... Go Green...</span>
+        </div>
+
+        <!-- Headline -->
+        <h1 class="hero-title" data-i18n-html="hero_title">
+          अपने घर के लिए सोलर सिस्टम <br>
+          <span class="hero-title-highlight">अब बिजली बिल की टेंशन खत्म!</span>
+        </h1>
+
+        <!-- Slogan & Subsidy Callout from Poster -->
+        <div class="hero-subsidy-callout">
+          <span class="subsidy-tag" data-i18n="hero_subsidy_tag">विशेष ऑफर</span>
+          <p data-i18n-html="hero_subsidy_callout">
+            सरकार दे रही है <strong>₹1,08,000* तक की सब्सिडी</strong> (PM Surya Ghar Yojna के तहत)।
+            <strong>आज ही संपर्क करें और अपने घर को बनाएं सोलर ऊर्जा से आत्मनिर्भर।</strong>
+          </p>
+        </div>
+
+        <!-- 3 Target Segments -->
+        <div class="target-sectors-row">
+          <div class="sector-pill">
+            <i class="fa-solid fa-circle-check"></i>
+            <span data-i18n="sector_resi">Residential (घर के लिए)</span>
+          </div>
+          <div class="sector-pill">
+            <i class="fa-solid fa-circle-check"></i>
+            <span data-i18n="sector_comm">Commercial (दुकान/ऑफिस के लिए)</span>
+          </div>
+          <div class="sector-pill">
+            <i class="fa-solid fa-circle-check"></i>
+            <span data-i18n="sector_ind">Industrial (उद्योगों के लिए)</span>
+          </div>
+        </div>
+
+        <!-- Sleek Hero Quick Action Pill (Luxury Corporate Style) -->
+        <div class="hero-quick-action">
+          <div class="hero-action-pill">
+            <div class="pill-icon-badge">
+              <i class="fa-solid fa-bolt"></i>
+            </div>
+            <div class="pill-info">
+              <span class="pill-tag">PM SURYA GHAR YOJANA</span>
+              <strong class="pill-title" data-i18n="hero_pill_text">₹78,000 से ₹1,08,000 की सब्सिडी तुरंत चेक करें</strong>
+            </div>
+            <a href="#calculator" class="pill-cta-btn" data-i18n="hero_pill_btn">
+              सब्सिडी व बचत देखें <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="hero-badges">
+          <div class="hero-badge-item">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span data-i18n="hero_badge_warranty">25+ वर्ष की परफॉरमेंस</span>
+          </div>
+          <div class="hero-badge-item">
+            <i class="fa-solid fa-award"></i>
+            <span data-i18n="hero_badge_brands">Tata • UTL • Waaree Authorised</span>
+          </div>
+          <div class="hero-badge-item">
+            <i class="fa-solid fa-bolt"></i>
+            <span data-i18n="hero_badge_bill">बिजली बिल में भारी कमी</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Visual Column -->
+      <div class="hero-media">
+        <div class="hero-image-wrapper">
+          <img src="assets/images/hero-solar.jpg" alt="Demo Solar Rooftop Installation by certified engineers" class="hero-main-img" id="heroMainImg">
+          
+          <!-- Floating Subsidy Badge -->
+          <div class="hero-floating-card">
+            <div class="floating-card-icon">
+              <i class="fa-solid fa-indian-rupee-sign"></i>
+            </div>
+            <div class="floating-card-info">
+              <span class="floating-number" data-i18n="hero_floating_subsidy_title">₹1,08,000</span>
+              <span class="floating-text" data-i18n="hero_floating_subsidy_sub">अधिकतम सरकारी सब्सिडी</span>
+            </div>
+          </div>
+
+          <div class="hero-floating-rating">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <span class="rating-text" data-i18n="hero_floating_rating">डेमो सिटी व डेमो क्षेत्र का सबसे भरोसेमंद सोलर वेंडर</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SECTION: हमारे प्रमुख उत्पाद एवं ब्रांड (Available Products & Brands)
+       ========================================================================= -->
+  <section class="products-showcase-section" id="products">
+    <div class="container">
+      
+      <div class="section-header text-center">
+        <div class="section-tag justify-center">
+          <i class="fa-solid fa-boxes-stacked"></i>
+          <span data-i18n="products_tag">हमारे प्रमुख उत्पाद एवं ब्रांड</span>
+        </div>
+        <h2 class="section-title" data-i18n="products_title">High Quality Solar Panels, Inverters & Batteries</h2>
+        <p class="section-subtitle" data-i18n="products_subtitle">
+          DEMO SOLAR LLP आधिकारिक तौर पर देश के शीर्ष ब्रांड्स TATA SOLAR, UTL SOLAR, और WAAREE SOLAR के 100% ओरिजिनल व वारंटी-युक्त उपकरण उपलब्ध कराता है।
+        </p>
+      </div>
+
+      <div class="products-grid-custom" id="productsGridContainer">
+        
+        <!-- Product 1: SOLAR PANELS (सोलर पैनल्स) -->
+        <div class="product-highlight-card">
+          <div class="product-brand-ribbon">
+            <span class="brand-tag tata-color">TATA SOLAR</span>
+            <span class="brand-tag waaree-color">WAAREE</span>
+          </div>
+          
+          <div class="product-image-box">
+            <img src="assets/images/prod-panels.png" alt="Tata Solar Panels" class="product-real-img" loading="lazy">
+          </div>
+
+          <div class="product-header">
+            <span class="product-sub-slogan" data-i18n="p1_sub">High Efficiency | Long Life</span>
+            <h3 class="product-main-title" data-i18n="p1_title">SOLAR PANELS (सोलर पैनल्स)</h3>
+            <div class="product-hindi-callout">
+              <i class="fa-solid fa-circle-check"></i> <span data-i18n="p1_hindi_callout">अधिक उत्पादन | अधिक बचत</span>
+            </div>
+          </div>
+
+          <p class="product-overview" data-i18n="p1_overview">
+            उच्चतम दक्षता वाले Monocrystalline PERC एवं N-Type TOPCon हाफ-कट सोलर पैनल्स जो कम धूप और बादलों वाले मौसम में भी अधिकतम बिजली बनाते हैं।
+          </p>
+
+          <ul class="product-features-list">
+            <li><i class="fa-solid fa-check-double"></i> <span data-i18n-html="p1_feat1"><strong>25+ वर्ष</strong> की लीनियर परफॉरमेंस वारंटी</span></li>
+            <li><i class="fa-solid fa-check-double"></i> <span data-i18n="p1_feat2">540W से 580W उच्च क्षमता वाले पैनल्स</span></li>
+            <li><i class="fa-solid fa-check-double"></i> <span data-i18n="p1_feat3">एंटी-रिफ्लेक्टिव टफेंड ग्लास (आंधी, ओले रोधी)</span></li>
+            <li><i class="fa-solid fa-check-double"></i> <span data-i18n="p1_feat4">PM सूर्य घर योजना सब्सिडी के लिए अधिकृत</span></li>
+          </ul>
+
+          <div class="product-card-footer">
+            <div class="warranty-badge-pill">
+              <i class="fa-solid fa-shield"></i> <span data-i18n="p1_badge">25 Year Warranty</span>
+            </div>
+            <a href="https://wa.me/910000000001?text=Mujhe%20Tata/Waaree%20Solar%20Panels%20ka%20rate%20chahiye." target="_blank" class="btn btn-primary btn-product">
+              <span data-i18n="p1_btn">पैनल रेट जानें</span> <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Product 2: INVERTERS (सोलर इनवर्टर्स) -->
+        <div class="product-highlight-card featured-product">
+          <div class="product-badge-popular" data-i18n="p2_popular">BESTSELLER</div>
+          <div class="product-brand-ribbon">
+            <span class="brand-tag utl-color">UTL SOLAR</span>
+            <span class="brand-tag tata-color">TATA</span>
+          </div>
+          
+          <div class="product-image-box">
+            <img src="assets/images/prod-inverters.png" alt="UTL Solar Inverters" class="product-real-img" loading="lazy">
+          </div>
+
+          <div class="product-header">
+            <span class="product-sub-slogan" data-i18n="p2_sub">Smart Energy for a Better Life</span>
+            <h3 class="product-main-title" data-i18n="p2_title">INVERTERS (सोलर इनवर्टर्स)</h3>
+            <div class="product-hindi-callout">
+              <i class="fa-solid fa-circle-check"></i> <span data-i18n="p2_hindi_callout">स्थिर बिजली | बेहतर परफॉरमेंस</span>
+            </div>
+          </div>
+
+          <p class="product-overview" data-i18n="p2_overview">
+            स्मार्ट rMPPT टेक्नोलॉजी युक्त On-Grid (ग्रिड-टाई) एवं Hybrid सोलर इनवर्टर्स जो बिजली कटौती के दौरान 0-सेकंड में बिना किसी झटके के बैकअप चालू करते हैं।
+          </p>
+
+          <ul class="product-features-list">
+            <li><i class="fa-solid fa-check-double"></i> <span data-i18n-html="p2_feat1"><strong>rMPPT तकनीक:</strong> 30% ज्यादा सोलर उत्पादन</span></li>
+            <li><i class="fa-solid fa-check-double"></i> <span data-i18n="p2_feat2">On-Grid, Off-Grid एवं Hybrid मॉडल्स उपलब्ध</span></li>
+            <li><i class="fa-solid fa-check-double"></i> <span data-i18n="p2_feat3">मल्टी-कलर डिजिटल LCD डिस्प्ले स्क्रीन</span></li>
+            <li><i class="fa-solid fa-check-double"></i> <span data-i18n="p2_feat4">हेवी लोड (AC, समर्सिबल, मोटर) चलाने में सक्षम</span></li>
+          </ul>
+
+          <div class="product-card-footer">
+            <div class="warranty-badge-pill">
+              <i class="fa-solid fa-bolt"></i> <span data-i18n="p2_badge">High Efficiency</span>
+            </div>
+            <a href="https://wa.me/910000000001?text=Mujhe%20UTL%20Solar%20Inverter%20ki%20jankari%20chahiye." target="_blank" class="btn btn-primary btn-product">
+              <span data-i18n="p2_btn">इनवर्टर रेट जानें</span> <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Product 3: BATTERIES (सोलर बैटरियां) -->
+        <div class="product-highlight-card">
+          <div class="product-brand-ribbon">
+            <span class="brand-tag waaree-color">WAAREE</span>
+            <span class="brand-tag utl-color">UTL SOLAR</span>
+          </div>
+          
+          <div class="product-image-box">
+            <img src="assets/images/prod-batteries.png" alt="Waaree Solar Batteries" class="product-real-img" loading="lazy">
+          </div>
+
+          <div class="product-header">
+            <span class="product-sub-slogan" data-i18n="p3_sub">Long Life | High Backup</span>
+            <h3 class="product-main-title" data-i18n="p3_title">BATTERIES (सोलर बैटरियां)</h3>
+            <div class="product-hindi-callout">
+              <i class="fa-solid fa-circle-check"></i> <span data-i18n="p3_hindi_callout">लंबी उम्र | ज्यादा बैकअप</span>
+            </div>
+          </div>
+
+          <p class="product-overview" data-i18n="p3_overview">
+            विशेष C10 सोलर डीप-साइकिल टॉल ट्यूबलर बैटरियां एवं मॉडर्न लिथियम फेरोफॉस्फेट (LiFePO4) बैटरियां जो रात में और बारिश के दिनों में भी लंबा बैकअप देती हैं।
+          </p>
+
+          <ul class="product-features-list">
+            <li><i class="fa-solid fa-check-double"></i> <span data-i18n-html="p3_feat1"><strong>C10 सोलर रेटिंग:</strong> फास्ट चार्जिंग व लॉन्ग बैकअप</span></li>
+            <li><i class="fa-solid fa-check-double"></i> <span data-i18n="p3_feat2">मोटी प्लेट्स से बनी — अत्यधिक लंबी लाइफ साइकिल</span></li>
+            <li><i class="fa-solid fa-check-double"></i> <span data-i18n="p3_feat3">बहुत कम पानी की खपत (Low Maintenance)</span></li>
+            <li><i class="fa-solid fa-check-double"></i> <span data-i18n="p3_feat4">3 साल से 10 साल तक की आधिकारिक वारंटी</span></li>
+          </ul>
+
+          <div class="product-card-footer">
+            <div class="warranty-badge-pill">
+              <i class="fa-solid fa-battery-full"></i> <span data-i18n="p3_badge">Long Backup</span>
+            </div>
+            <a href="https://wa.me/910000000001?text=Mujhe%20Waaree/UTL%20Solar%20Battery%20chahiye." target="_blank" class="btn btn-primary btn-product">
+              <span data-i18n="p3_btn">बैटरी रेट जानें</span> <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       SECTION: हमारे 6 प्रमुख लाभ (6 Key Benefits)
+       ========================================================================= -->
+  <section class="benefits-poster-section" id="benefits">
+    <div class="container">
+      
+      <div class="section-header text-center">
+        <div class="section-tag justify-center">
+          <i class="fa-solid fa-shield-check"></i>
+          <span data-i18n="benefits_tag">सोलर लगाने के फायदे</span>
+        </div>
+        <h2 class="section-title" data-i18n="benefits_title">DEMO SOLAR LLP से सोलर सिस्टम क्यों लगवाएं?</h2>
+        <p class="section-subtitle" data-i18n="benefits_subtitle">
+          हम उत्तर प्रदेश के अधिकृत वेंडर हैं और आपके घर, दुकान व फैक्ट्री के लिए सुरक्षित, टिकाऊ व किफायती समाधान प्रदान करते हैं।
+        </p>
+      </div>
+
+      <div class="benefits-grid-six">
+        
+        <!-- Benefit 1 -->
+        <div class="benefit-box-card">
+          <div class="benefit-icon-circle green-bg">
+            <i class="fa-solid fa-bolt"></i>
+          </div>
+          <h4 class="benefit-name" data-i18n="b1_name">बिजली बिल में भारी कमी</h4>
+          <p class="benefit-desc" data-i18n="b1_desc">अपने छत की धूप से अपनी बिजली बनाएं और 90% तक बिजली बिल कम करें।</p>
+        </div>
+
+        <!-- Benefit 2 -->
+        <div class="benefit-box-card">
+          <div class="benefit-icon-circle green-bg">
+            <i class="fa-solid fa-leaf"></i>
+          </div>
+          <h4 class="benefit-name" data-i18n="b2_name">पर्यावरण के लिए सुरक्षित</h4>
+          <p class="benefit-desc" data-i18n="b2_desc">जीरो प्रदूषण, ग्रीन एनर्जी जो पर्यावरण को स्वच्छ और हरा-भरा रखती है।</p>
+        </div>
+
+        <!-- Benefit 3 -->
+        <div class="benefit-box-card">
+          <div class="benefit-icon-circle green-bg">
+            <i class="fa-solid fa-house"></i>
+          </div>
+          <h4 class="benefit-name" data-i18n="b3_name">घर, दुकान, फैक्ट्री सभी के लिए उपयुक्त</h4>
+          <p class="benefit-desc" data-i18n="b3_desc">1 kW से लेकर 500 kW तक के सभी छोटे-बड़े प्रोजेक्ट्स का सफल समाधान।</p>
+        </div>
+
+        <!-- Benefit 4 -->
+        <div class="benefit-box-card">
+          <div class="benefit-icon-circle green-bg">
+            <i class="fa-solid fa-gear"></i>
+          </div>
+          <h4 class="benefit-name" data-i18n="b4_name">आधुनिक तकनीक और टिकाऊ समाधान</h4>
+          <p class="benefit-desc" data-i18n="b4_desc">हॉट-डिप गैल्वेनाइज्ड स्ट्रक्चर, ओरिजिनल केबल्स व टॉप क्लास उपकरण।</p>
+        </div>
+
+        <!-- Benefit 5 -->
+        <div class="benefit-box-card">
+          <div class="benefit-icon-circle green-bg">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <h4 class="benefit-name" data-i18n="b5_name">25+ वर्ष की परफॉरमेंस</h4>
+          <p class="benefit-desc" data-i18n="b5_desc">25 साल की आधिकारिक लीनियर वारंटी जिससे आपकी पीढ़ियों तक बिजली फ्री रहे।</p>
+        </div>
+
+        <!-- Benefit 6 -->
+        <div class="benefit-box-card">
+          <div class="benefit-icon-circle green-bg">
+            <i class="fa-solid fa-indian-rupee-sign"></i>
+          </div>
+          <h4 class="benefit-name" data-i18n="b6_name">सरकारी सब्सिडी का लाभ उठाएं</h4>
+          <p class="benefit-desc" data-i18n="b6_desc">PM सूर्य घर योजना के तहत ₹1,08,000* तक की सब्सिडी सीधे आपके बैंक खाते में।</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Interactive Solar Savings & PM Surya Ghar Subsidy Calculator Section -->
+  <section class="calculator-section" id="calculator">
+    <div class="container">
+      <div class="calculator-card-wrapper">
+        <div class="calc-header-row">
+          <div class="calc-title-col">
+            <div class="section-tag light-tag">
+              <i class="fa-solid fa-calculator"></i>
+              <span data-i18n="calc_tag">PM SURYA GHAR SUBSIDY CALCULATOR</span>
+            </div>
+            <h2 class="calc-title" data-i18n="calc_title">सोलर सब्सिडी व बचत कैलकुलेटर</h2>
+            <p class="calc-subtitle" data-i18n="calc_subtitle">
+              अपना मासिक बिजली बिल चुनें और देखें कि आपको कितनी सरकारी सब्सिडी (₹1,08,000 तक) मिलेगी और आपकी 25 साल में कितनी बचत होगी:
+            </p>
+          </div>
+          
+          <div class="calc-type-selector">
+            <button class="calc-type-btn active" id="btnResidential" data-type="residential">
+              <i class="fa-solid fa-house"></i> <span data-i18n="calc_type_resi">Residential (घर के लिए)</span>
+            </button>
+            <button class="calc-type-btn" id="btnCommercial" data-type="commercial">
+              <i class="fa-solid fa-building"></i> <span data-i18n="calc_type_comm">Commercial (दुकान/फैक्ट्री)</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="calc-body-grid">
+          
+          <!-- Slider & Controls -->
+          <div class="calc-controls-col">
+            <div class="slider-group">
+              <div class="slider-header">
+                <label for="monthlyBillRange" class="slider-label" data-i18n="calc_bill_label">आपका औसत मासिक बिजली बिल</label>
+                <div class="slider-value-display">
+                  <span class="currency-symbol">₹</span>
+                  <span id="billDisplayVal">3,500</span>
+                  <span class="month-unit" id="calcMonthUnit" data-i18n="calc_unit_mo">/माह</span>
+                </div>
+              </div>
+              <input type="range" class="custom-range" id="monthlyBillRange" min="1000" max="25000" step="250" value="3500">
+              <div class="slider-range-markers">
+                <span>₹1,000</span>
+                <span>₹5,000</span>
+                <span>₹10,000</span>
+                <span>₹15,000</span>
+                <span>₹25,000+</span>
+              </div>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-header">
+                <label for="sunHoursSelect" class="slider-label" data-i18n="calc_region_label">क्षेत्र (सोलर रेडिएशन)</label>
+                <span class="sun-hours-tag" id="sunHoursDisplay">5.2 hrs/day</span>
+              </div>
+              <select id="sunHoursSelect" class="calc-select">
+                <option value="5.2" selected data-i18n="calc_region_opt1">डेमो सिटी / डेमो राज्य (डेमो क्षेत्र ~5.2 hrs)</option>
+                <option value="4.8" data-i18n="calc_region_opt2">मध्यम धूप क्षेत्र (~4.8 hrs)</option>
+                <option value="5.8" data-i18n="calc_region_opt3">अत्यधिक धूप क्षेत्र (~5.8 hrs)</option>
+              </select>
+            </div>
+
+            <!-- Subsidy Box -->
+            <div class="subsidy-highlight-card">
+              <div class="subsidy-icon"><i class="fa-solid fa-gift"></i></div>
+              <div class="subsidy-text">
+                <strong id="calcSubsidyAmount">मान्य सब्सिडी: ₹78,000</strong>
+                <span id="calcSubsidyNote" data-i18n="calc_subsidy_note">PM Surya Ghar Yojna के तहत सीधा बैंक ट्रांसफर (DBT) | DEMO SOLAR द्वारा पूर्ण फाइलिंग सहायता</span>
+              </div>
+            </div>
+
+            <div class="calc-feature-chips">
+              <span class="chip"><i class="fa-solid fa-certificate"></i> <span data-i18n="calc_chip1">UPNEDA अधिकृत वेंडर द्वारा नेट मीटरिंग एवं सब्सिडी अप्रूवल</span></span>
+              <span class="chip"><i class="fa-solid fa-arrow-trend-up"></i> <span data-i18n="calc_chip2">वार्षिक बिजली दरों में बढ़ोतरी से 25 साल तक पूरी सुरक्षा</span></span>
+            </div>
+          </div>
+
+          <!-- Dynamic Output Results -->
+          <div class="calc-results-col">
+            <div class="result-metric-card primary-metric">
+              <span class="metric-label" data-i18n="calc_metric_label">25 वर्षों में अनुमानित कुल बचत</span>
+              <div class="metric-big-number" id="calc25YearSavings">₹8,45,000</div>
+              <span class="metric-sub">
+                <span data-i18n="calc_metric_sub_prefix">हर साल होगी लगभग</span> 
+                <strong id="calcYearlySavings">₹33,800</strong> 
+                <span data-i18n="calc_metric_sub_suffix">की सीधी बचत!</span>
+              </span>
+            </div>
+
+            <!-- Interactive Bill Comparison Meter -->
+            <div class="calc-bill-comparison-box">
+              <div class="comparison-header">
+                <span class="comparison-title" data-i18n="calc_comparison_title"><i class="fa-solid fa-chart-column"></i> बिजली बिल में भारी कमी</span>
+                <span class="comparison-badge" id="calcSavingsPercentBadge">~90% बचत</span>
+              </div>
+              <div class="comparison-bars-wrap">
+                <div class="comparison-bar-row">
+                  <span class="cbar-label" data-i18n="calc_cbar_current">वर्तमान बिल:</span>
+                  <div class="cbar-track">
+                    <div class="cbar-fill current-fill" style="width: 100%;"></div>
+                  </div>
+                  <span class="cbar-val current-val" id="cbarCurrentVal">₹3,500/माह</span>
+                </div>
+                <div class="comparison-bar-row">
+                  <span class="cbar-label" data-i18n="calc_cbar_solar">सोलर के बाद:</span>
+                  <div class="cbar-track">
+                    <div class="cbar-fill solar-fill" id="cbarSolarFill" style="width: 10%;"></div>
+                  </div>
+                  <span class="cbar-val solar-val" id="cbarSolarVal">₹350/माह</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="results-stats-row">
+              <div class="stat-mini-box">
+                <i class="fa-solid fa-solar-panel"></i>
+                <div class="mini-meta">
+                  <span class="mini-val" id="calcPanelsCount">8 Panels</span>
+                  <span class="mini-label"><span data-i18n="calc_stat_size_label">अनुशंसित क्षमता</span> (<span id="calcSystemKw">3.2 kW</span>)</span>
+                </div>
+              </div>
+
+              <div class="stat-mini-box">
+                <i class="fa-solid fa-ruler-combined"></i>
+                <div class="mini-meta">
+                  <span class="mini-val" id="calcRoofSpace">160 sq ft</span>
+                  <span class="mini-label" data-i18n="calc_stat_roof_label">छत पर आवश्यक जगह</span>
+                </div>
+              </div>
+
+              <div class="stat-mini-box">
+                <i class="fa-solid fa-leaf"></i>
+                <div class="mini-meta">
+                  <span class="mini-val" id="calcCo2Offset">3.8 Tons</span>
+                  <span class="mini-label" data-i18n="calc_stat_co2_label">CO2 उत्सर्जन में कमी (92 पेड़)</span>
+                </div>
+              </div>
+
+              <div class="stat-mini-box">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                <div class="mini-meta">
+                  <span class="mini-val" id="calcPayback">2.8 Years</span>
+                  <span class="mini-label" data-i18n="calc_stat_payback_label">लागत वसूली (Payback)</span>
+                </div>
+              </div>
+            </div>
+
+            <button class="btn btn-primary btn-block calc-cta-btn" id="openProposalModalBtn">
+              <span data-i18n="calc_btn_quote">मुफ्त साइट सर्वे व सब्सिडी के लिए संपर्क करें</span> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recent Installation Projects Showcase Section -->
+  <section class="projects-section" id="projects-gallery">
+    <div class="container">
+      <div class="projects-header-row">
+        <div class="section-tag light-tag">
+          <i class="fa-solid fa-solar-panel"></i>
+          <span data-i18n="projects_tag">वास्तविक कार्य एवं स्थापनाएं</span>
+        </div>
+        <h2 class="section-title" data-i18n="projects_title">डेमो सिटी एवं डेमो क्षेत्र में हमारे सफल सोलर प्रोजेक्ट्स</h2>
+        <p class="section-subtitle" data-i18n="projects_subtitle">
+          देखें कैसे DEMO SOLAR LLP ने डेमो सिटी के घरों, दुकानों और उद्योगों का बिजली बिल शून्य किया है।
+        </p>
+
+        <!-- Category Filters -->
+        <div class="projects-filter-bar" id="projectsFilterBar">
+          <button type="button" class="proj-filter-btn active" data-filter="all">
+            <i class="fa-solid fa-border-all"></i> <span data-i18n="filter_all">सभी प्रोजेक्ट्स</span>
+          </button>
+          <button type="button" class="proj-filter-btn" data-filter="residential">
+            <i class="fa-solid fa-house"></i> <span data-i18n="filter_residential">घरेलू (Residential)</span>
+          </button>
+          <button type="button" class="proj-filter-btn" data-filter="commercial">
+            <i class="fa-solid fa-store"></i> <span data-i18n="filter_commercial">कमर्शियल (Commercial)</span>
+          </button>
+          <button type="button" class="proj-filter-btn" data-filter="industrial">
+            <i class="fa-solid fa-industry"></i> <span data-i18n="filter_industrial">इंडस्ट्रियल (Industrial)</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Dynamic Project Cards Grid -->
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Rendered dynamically by main.js with fallback and admin projects -->
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section class="about-section" id="about">
+    <div class="container about-container">
+      
+      <!-- Left Visual Montage -->
+      <div class="about-media-col">
+        <div class="about-media-stack">
+          <div class="about-img-main">
+            <img src="assets/images/about-solar.jpg" alt="Engineers inspecting solar energy park" class="about-photo-1">
+          </div>
+          <div class="about-img-secondary">
+            <img src="assets/images/commercial-solar.jpg" alt="Commercial solar panel rooftop array" class="about-photo-2">
+          </div>
+          <div class="experience-stamp">
+            <span class="stamp-years">UPNEDA</span>
+            <span class="stamp-text">Authorised Partner Demo City</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Content Details -->
+      <div class="about-content-col">
+        <div class="section-tag">
+          <i class="fa-solid fa-building"></i>
+          <span data-i18n="about_tag">ABOUT DEMO SOLAR LLP</span>
+        </div>
+        <h2 class="section-title" data-i18n="about_title">
+          डेमो सिटी व डेमो क्षेत्र का सबसे विश्वसनीय सोलर समाधान प्रदाता
+        </h2>
+        <p class="about-lead" data-i18n-html="about_lead">
+          <strong>DEMO SOLAR LLP</strong> उत्तर प्रदेश नवीन एवं नवीकरणीय ऊर्जा विकास एजेंसी (UPNEDA) द्वारा मान्यता प्राप्त अधिकृत वेंडर है। हम डेमो सिटी और आस-पास के क्षेत्रों में घरों, दुकानों, राइस मिलों, कोल्ड स्टोरेज और फैक्ट्रियों के लिए टाटा, यूटीएल और वारी सोलर के सिस्टम्स की विश्वसनीय स्थापना करते हैं।
+        </p>
+
+        <!-- Feature Points -->
+        <div class="about-checklist">
+          <div class="checklist-item">
+            <div class="check-icon"><i class="fa-solid fa-check"></i></div>
+            <div class="check-text">
+              <h4 data-i18n="about_check1_title">100% ओरिजिनल ब्रांड्स उपकरण</h4>
+              <p data-i18n="about_check1_desc">टाटा सोलर, यूटीएल एवं वारी के अधिकृत सोलर पैनल्स, इनवर्टर्स व बैटरियां।</p>
+            </div>
+          </div>
+          <div class="checklist-item">
+            <div class="check-icon"><i class="fa-solid fa-check"></i></div>
+            <div class="check-text">
+              <h4 data-i18n="about_check2_title">सब्सिडी व नेट मीटरिंग की पूरी जिम्मेदारी</h4>
+              <p data-i18n="about_check2_desc">बिजली विभाग (DISCOM) और सरकारी पोर्टल पर कागजी कार्यवाही हम खुद कराते हैं।</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Founder Signature & Call Action -->
+        <div class="about-footer-row">
+          <div class="founder-info">
+            <div class="founder-meta">
+              <h5 class="founder-name" data-i18n="about_founder_name">Demo Partner</h5>
+              <span class="founder-role" data-i18n="about_founder_role">Managing Partner • DEMO SOLAR LLP</span>
+              <span class="founder-phone"><i class="fa-solid fa-phone"></i> 0000000001 / 0000000002</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary"><span data-i18n="about_btn">संपर्क करें</span> <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Working Process / How It Works -->
+  <section class="process-section" id="process">
+    <div class="container">
+      
+      <div class="section-header text-center">
+        <div class="section-tag justify-center">
+          <i class="fa-solid fa-route"></i>
+          <span data-i18n="process_tag">आसान प्रक्रिया</span>
+        </div>
+        <h2 class="section-title" data-i18n="process_title">सोलर लगवाने के 4 आसान चरण</h2>
+        <p class="section-subtitle" data-i18n="process_subtitle">
+          साइट सर्वे से लेकर नेट मीटर चालू होने और बैंक में सब्सिडी आने तक, Demo सोलर हर कदम पर आपके साथ है।
+        </p>
+      </div>
+
+      <div class="process-steps-row">
+        
+        <!-- Step 1 -->
+        <div class="process-step-card">
+          <div class="step-badge">01</div>
+          <div class="step-icon-wrap">
+            <i class="fa-solid fa-map-location-dot"></i>
+          </div>
+          <h3 class="step-title" data-i18n="step1_title">1. फ्री साइट सर्वे</h3>
+          <p class="step-desc" data-i18n="step1_desc">
+            हमारी टेक्निकल टीम आपकी छत का माप, धूप की दिशा और बिजली लोड का मुफ्त निरीक्षण करती है।
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="process-step-card">
+          <div class="step-badge">02</div>
+          <div class="step-icon-wrap">
+            <i class="fa-solid fa-hand-holding-dollar"></i>
+          </div>
+          <h3 class="step-title" data-i18n="step2_title">2. सब्सिडी रजिस्ट्रेशन</h3>
+          <p class="step-desc" data-i18n="step2_desc">
+            PM सूर्य घर योजना के राष्ट्रीय पोर्टल पर आपका ऑनलाइन आवेदन और डॉक्यूमेंटेशन हम पूरा करते हैं।
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="process-step-card">
+          <div class="step-badge">03</div>
+          <div class="step-icon-wrap">
+            <i class="fa-solid fa-tools"></i>
+          </div>
+          <h3 class="step-title" data-i18n="step3_title">3. फास्ट इंस्टालेशन</h3>
+          <p class="step-desc" data-i18n="step3_desc">
+            मजबूत गैल्वेनाइज्ड स्ट्रक्चर पर टाटा/वारी पैनल्स और यूटीएल इनवर्टर को 2 दिनों में स्थापित किया जाता है।
+          </p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="process-step-card">
+          <div class="step-badge">04</div>
+          <div class="step-icon-wrap">
+            <i class="fa-solid fa-power-off"></i>
+          </div>
+          <h3 class="step-title" data-i18n="step4_title">4. नेट मीटर व सब्सिडी</h3>
+          <p class="step-desc" data-i18n="step4_desc">
+            बिजली विभाग द्वारा नेट मीटर चालू, सब्सिडी सीधे आपके खाते में और फ्री सोलर बिजली का आनंद!
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Official Certifications & Government Authorisations Section -->
+  <section class="certifications-section" id="certifications">
+    <div class="container">
+      
+      <div class="section-header text-center">
+        <div class="section-tag justify-center">
+          <i class="fa-solid fa-stamp"></i>
+          <span data-i18n="cert_tag">सरकारी मान्यता एवं गुणवत्ता प्रमाणपत्र</span>
+        </div>
+        <h2 class="section-title text-white" data-i18n="cert_title">UPNEDA अधिकृत व राष्ट्रीय मानकों द्वारा प्रमाणित</h2>
+        <p class="section-subtitle cert-sub-text" data-i18n="cert_subtitle">
+          DEMO SOLAR LLP सभी सरकारी दिशा-निर्देशों, सुरक्षा मानकों और शीर्ष सोलर ब्रांड्स द्वारा आधिकारिक मान्यता प्राप्त वेंडर है।
+        </p>
+      </div>
+
+      <!-- Trust Authority Badges Strip -->
+      <div class="cert-authority-strip">
+        <div class="cert-auth-pill">
+          <div class="auth-icon-wrap"><i class="fa-solid fa-building-columns"></i></div>
+          <div class="auth-pill-text">
+            <strong>UPNEDA</strong>
+            <span data-i18n="cert_auth_upneda">उत्तर प्रदेश सरकार अधिकृत</span>
+          </div>
+        </div>
+        <div class="cert-auth-pill">
+          <div class="auth-icon-wrap"><i class="fa-solid fa-solar-panel"></i></div>
+          <div class="auth-pill-text">
+            <strong>MNRE</strong>
+            <span data-i18n="cert_auth_mnre">PM सूर्य घर रजिस्टर्ड</span>
+          </div>
+        </div>
+        <div class="cert-auth-pill">
+          <div class="auth-icon-wrap"><i class="fa-solid fa-certificate"></i></div>
+          <div class="auth-pill-text">
+            <strong>BIS / ALMM</strong>
+            <span data-i18n="cert_auth_almm">उच्चतम सुरक्षा मानक</span>
+          </div>
+        </div>
+        <div class="cert-auth-pill">
+          <div class="auth-icon-wrap"><i class="fa-solid fa-award"></i></div>
+          <div class="auth-pill-text">
+            <strong>ISO 9001:2015</strong>
+            <span data-i18n="cert_auth_iso">क्वालिटी मैनेजमेंट</span>
+          </div>
+        </div>
+        <div class="cert-auth-pill">
+          <div class="auth-icon-wrap"><i class="fa-solid fa-briefcase"></i></div>
+          <div class="auth-pill-text">
+            <strong>Govt. of India</strong>
+            <span data-i18n="cert_auth_msme">MSME & MCA LLP</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 High-Authority Certificate Cards Grid -->
+      <div class="cert-cards-grid">
+        
+        <!-- Certificate 1: UPNEDA Authorised Vendor -->
+        <div class="cert-card">
+          <div class="cert-card-header">
+            <div class="cert-seal-badge gold-seal">
+              <i class="fa-solid fa-award"></i>
+            </div>
+            <div class="cert-header-meta">
+              <span class="cert-org-label">GOVT OF UTTAR PRADESH</span>
+              <span class="cert-status-tag verified"><i class="fa-solid fa-circle-check"></i> <span data-i18n="cert_verified_tag">आधिकारिक प्रमाणित</span></span>
+            </div>
+          </div>
+          <div class="cert-card-body">
+            <h3 class="cert-name" data-i18n="cert1_name">UPNEDA अधिकृत वेंडर प्रमाणपत्र</h3>
+            <p class="cert-authority" data-i18n="cert1_authority">उत्तर प्रदेश नवीन एवं नवीकरणीय ऊर्जा विकास एजेंसी (UPNEDA)</p>
+            <p class="cert-desc" data-i18n="cert1_desc">
+              डेमो सिटी व डेमो क्षेत्र क्षेत्र के लिए अधिकृत चैनल पार्टनर। Demo DISCOM बिजली विभाग के साथ डायरेक्ट नेट मीटरिंग और ग्रिड अप्रूवल की पूर्ण कानूनी मान्यता।
+            </p>
+            <ul class="cert-points">
+              <li><i class="fa-solid fa-check"></i> <span data-i18n="cert1_p1">DISCOM नेट-मीटरिंग अप्रूवल अथॉरिटी</span></li>
+              <li><i class="fa-solid fa-check"></i> <span data-i18n="cert1_p2">सरकारी पोर्टल पर 100% वैध वेंडर आईडी</span></li>
+            </ul>
+          </div>
+          <div class="cert-card-footer">
+            <span class="cert-licence-no">Licence: <strong>UPNEDA/DEMO/VND-0000</strong></span>
+          </div>
+        </div>
+
+        <!-- Certificate 2: PM Surya Ghar Muft Bijli Yojana (MNRE) -->
+        <div class="cert-card">
+          <div class="cert-card-header">
+            <div class="cert-seal-badge orange-seal">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <div class="cert-header-meta">
+              <span class="cert-org-label">MINISTRY OF NEW & RENEWABLE ENERGY</span>
+              <span class="cert-status-tag verified"><i class="fa-solid fa-circle-check"></i> <span data-i18n="cert_verified_tag">आधिकारिक प्रमाणित</span></span>
+            </div>
+          </div>
+          <div class="cert-card-body">
+            <h3 class="cert-name" data-i18n="cert2_name">PM सूर्य घर योजना अधिकृत वेंडर</h3>
+            <p class="cert-authority" data-i18n="cert2_authority">National Portal for Rooftop Solar, Govt. of India</p>
+            <p class="cert-desc" data-i18n="cert2_desc">
+              केंद्र सरकार के राष्ट्रीय पोर्टल पर रजिस्टर्ड अधिकृत सोलर EPC एजेंसी। ग्राहकों को ₹78,000 से ₹1,08,000 की डायरेक्ट बैंक ट्रांसफर (DBT) सब्सिडी फाइलिंग की मान्यता।
+            </p>
+            <ul class="cert-points">
+              <li><i class="fa-solid fa-check"></i> <span data-i18n="cert2_p1">सीधा बैंक खाते में DBT सब्सिडी अप्रूवल</span></li>
+              <li><i class="fa-solid fa-check"></i> <span data-i18n="cert2_p2">100% ऑनलाइन ट्रैकिंग व क्लेम फाइलिंग</span></li>
+            </ul>
+          </div>
+          <div class="cert-card-footer">
+            <span class="cert-licence-no">Reg ID: <strong>MNRE/PMSGY/DEMO-0000</strong></span>
+          </div>
+        </div>
+
+        <!-- Certificate 3: Brand Partner Authorisation (Tata, UTL, Waaree) -->
+        <div class="cert-card">
+          <div class="cert-card-header">
+            <div class="cert-seal-badge blue-seal">
+              <i class="fa-solid fa-handshake-angle"></i>
+            </div>
+            <div class="cert-header-meta">
+              <span class="cert-org-label">OEM AUTHORISED CHANNEL PARTNER</span>
+              <span class="cert-status-tag verified"><i class="fa-solid fa-circle-check"></i> <span data-i18n="cert_verified_tag">आधिकारिक प्रमाणित</span></span>
+            </div>
+          </div>
+          <div class="cert-card-body">
+            <h3 class="cert-name" data-i18n="cert3_name">टाटा, यूटीएल व वारी अधिकृत पार्टनर</h3>
+            <p class="cert-authority" data-i18n="cert3_authority">TATA Power Solar • UTL Solar • WAAREE Energies</p>
+            <p class="cert-desc" data-i18n="cert3_desc">
+              देश के शीर्ष सोलर निर्माताओं के आधिकारिक डीलरशिप व डिस्ट्रीब्यूटर प्रमाणपत्र। सभी उपकरणों पर 100% ओरिजिनल सीरियल नंबर व 25 साल की आधिकारिक निर्माता वारंटी।
+            </p>
+            <ul class="cert-points">
+              <li><i class="fa-solid fa-check"></i> <span data-i18n="cert3_p1">100% ओरिजिनल OEM वारंटी कार्ड</span></li>
+              <li><i class="fa-solid fa-check"></i> <span data-i18n="cert3_p2">डायरेक्ट फ़ैक्ट्री रेट और लोकल सर्विस सपोर्ट</span></li>
+            </ul>
+          </div>
+          <div class="cert-card-footer">
+            <span class="cert-licence-no">Auth: <strong>DEMO-PARTNER/0000</strong></span>
+          </div>
+        </div>
+
+        <!-- Certificate 4: BIS, ALMM & ISO 9001:2015 Standards -->
+        <div class="cert-card">
+          <div class="cert-card-header">
+            <div class="cert-seal-badge emerald-seal">
+              <i class="fa-solid fa-stamp"></i>
+            </div>
+            <div class="cert-header-meta">
+              <span class="cert-org-label">QUALITY & SAFETY STANDARDS</span>
+              <span class="cert-status-tag verified"><i class="fa-solid fa-circle-check"></i> <span data-i18n="cert_verified_tag">आधिकारिक प्रमाणित</span></span>
+            </div>
+          </div>
+          <div class="cert-card-body">
+            <h3 class="cert-name" data-i18n="cert4_name">BIS एवं ALMM सुरक्षा अनुपालन</h3>
+            <p class="cert-authority" data-i18n="cert4_authority">Bureau of Indian Standards & ISO 9001:2015 QMS</p>
+            <p class="cert-desc" data-i18n="cert4_desc">
+              नवीन एवं नवीकरणीय ऊर्जा मंत्रालय (MNRE) की स्वीकृत मॉडल सूची (ALMM) के अनुरूप पैनल्स और 150 km/h आंधी-रोधी हॉट-डिप गैल्वेनाइज्ड स्ट्रक्चर का उपयोग।
+            </p>
+            <ul class="cert-points">
+              <li><i class="fa-solid fa-check"></i> <span data-i18n="cert4_p1">हॉट-डिप गैल्वेनाइज्ड स्ट्रक्चर (आंधी रोधी)</span></li>
+              <li><i class="fa-solid fa-check"></i> <span data-i18n="cert4_p2">क्लास-ए फायर सेफ्टी व कॉपर अर्थिंग किट</span></li>
+            </ul>
+          </div>
+          <div class="cert-card-footer">
+            <span class="cert-licence-no">Standards: <strong>IS 14286 / IEC 61215 / ISO 9001</strong></span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Trust Callout Box -->
+      <div class="cert-trust-banner">
+        <div class="ctb-left">
+          <div class="ctb-icon"><i class="fa-solid fa-file-shield"></i></div>
+          <div class="ctb-text">
+            <h4 data-i18n="cert_banner_title">सरकारी सब्सिडी और नेट-मीटरिंग की 100% गारंटी</h4>
+            <p data-i18n="cert_banner_sub">DEMO SOLAR LLP के साथ सोलर सिस्टम लगवाते समय आपको किसी भी सरकारी दफ़्तर जाने की ज़रूरत नहीं, संपूर्ण प्रक्रिया हम पूरी करते हैं।</p>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-primary ctb-btn" data-i18n="cert_banner_btn">मुफ्त सर्वे व सब्सिडी के लिए संपर्क करें <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact & Office Location Section -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      
+      <div class="section-header text-center">
+        <div class="section-tag justify-center">
+          <i class="fa-solid fa-phone"></i>
+          <span data-i18n="contact_tag">आज ही संपर्क करें</span>
+        </div>
+        <h2 class="section-title" data-i18n="contact_title">अपने घर को बनाएं सोलर ऊर्जा से आत्मनिर्भर</h2>
+        <p class="section-subtitle" data-i18n="contact_subtitle">
+          DEMO SOLAR LLP के डेमो सिटी कार्यालय में पधारें या सीधे फोन/व्हाट्सएप पर बात करें।
+        </p>
+      </div>
+
+      <div class="contact-grid-wrapper">
+        
+        <!-- Left: Office & Partner Details Card -->
+        <div class="office-details-card">
+          <div class="office-brand-header">
+            <h3>DEMO SOLAR LLP</h3>
+            <span class="office-tagline">Clean Energy | Bright Future</span>
+          </div>
+
+          <div class="office-info-list">
+            <div class="office-item">
+              <div class="office-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <strong data-i18n="office_address_title">कार्यालय पता (Office Address):</strong>
+                <p data-i18n="office_address_val">123 Demo Street, Sample Nagar, Demo City - 100001, Demo State</p>
+              </div>
+            </div>
+
+            <div class="office-item">
+              <div class="office-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <strong data-i18n="office_phone_title">फोन नंबर (Mobile Numbers):</strong>
+                <p><a href="tel:0000000001"><strong>0000000001</strong></a> / <a href="tel:0000000002">0000000002</a></p>
+              </div>
+            </div>
+
+            <div class="office-item">
+              <div class="office-icon"><i class="fa-brands fa-whatsapp"></i></div>
+              <div>
+                <strong data-i18n="office_wa_title">व्हाट्सएप (WhatsApp Chat):</strong>
+                <p><a href="https://wa.me/910000000001" target="_blank" class="wa-text-link" data-i18n="office_wa_val">0000000001 (Click to Chat)</a></p>
+              </div>
+            </div>
+
+            <div class="office-item">
+              <div class="office-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <strong data-i18n="office_email_title">ईमेल (Email):</strong>
+                <p><a href="mailto:demo@example.com">demo@example.com</a> / <a href="mailto:info@example.com">info@example.com</a></p>
+              </div>
+            </div>
+
+            <div class="office-item">
+              <div class="office-icon"><i class="fa-solid fa-globe"></i></div>
+              <div>
+                <strong data-i18n="office_website_title">वेबसाइट (Website):</strong>
+                <p><a href="https://www.example.com" target="_blank" rel="noopener noreferrer">www.example.com</a></p>
+              </div>
+            </div>
+
+            <div class="office-item">
+              <div class="office-icon"><i class="fa-solid fa-user-tie"></i></div>
+              <div>
+                <strong data-i18n="office_partner_title">प्रबंधक (Managing Partner):</strong>
+                <p>Demo Partner</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick WhatsApp CTA -->
+          <a href="https://wa.me/910000000001?text=Namaste%20Demo%20Partner%20ji,%20mujhe%20solar%20system%20ke%20bare%20me%20jankari%20chahiye." target="_blank" class="btn btn-whatsapp-card">
+            <i class="fa-brands fa-whatsapp"></i> <span data-i18n="office_wa_btn">सीधे व्हाट्सएप पर कोटेशन मांगें</span>
+          </a>
+        </div>
+
+        <!-- Right: Instant Callback & Free Site Survey Form -->
+        <div class="consultation-card">
+          <div class="consultation-header">
+            <h3 data-i18n="form_title">मुफ्त साइट सर्वे व सब्सिडी फॉर्म</h3>
+            <p data-i18n="form_subtitle">अपना विवरण दर्ज करें, हमारी टेक्निकल टीम 2 घंटे में कॉल करेगी।</p>
+          </div>
+
+          <form id="consultationForm" class="consult-form">
+            <div class="form-group">
+              <label for="consultName" data-i18n="form_name_label">आपका पूरा नाम (Full Name) *</label>
+              <div class="input-wrap">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" id="consultName" placeholder="उदा. डेमो यूज़र" data-i18n-placeholder="form_name_ph" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="consultPhone" data-i18n="form_phone_label">मोबाइल नंबर (WhatsApp Number) *</label>
+              <div class="input-wrap">
+                <i class="fa-solid fa-phone"></i>
+                <input type="tel" id="consultPhone" placeholder="0000000001" data-i18n-placeholder="form_phone_ph" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="consultProperty" data-i18n="form_prop_label">सोलर किसके लिए चाहिए?</label>
+                <select id="consultProperty" class="form-control">
+                  <option value="residential" data-i18n="form_prop_opt1">Residential (घर के लिए)</option>
+                  <option value="commercial" data-i18n="form_prop_opt2">Commercial (दुकान/ऑफिस के लिए)</option>
+                  <option value="industrial" data-i18n="form_prop_opt3">Industrial (फैक्ट्री/उद्योग के लिए)</option>
+                  <option value="agriculture" data-i18n="form_prop_opt4">Agricultural (सोलर पंप)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="consultBill" data-i18n="form_bill_label">औसत मासिक बिजली बिल</label>
+                <select id="consultBill" class="form-control">
+                  <option value="1500-3000" data-i18n="form_bill_opt1">₹1,500 - ₹3,000</option>
+                  <option value="3000-6000" selected data-i18n="form_bill_opt2">₹3,000 - ₹6,000</option>
+                  <option value="6000-12000" data-i18n="form_bill_opt3">₹6,000 - ₹12,000</option>
+                  <option value="12000+" data-i18n="form_bill_opt4">₹12,000 से अधिक</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="consultMessage" data-i18n="form_addr_label">आपका पता व कस्बा (Address)</label>
+              <textarea id="consultMessage" rows="2" placeholder="उदा. 123 डेमो स्ट्रीट, डेमो सिटी या आपका गांव/मोहल्ला" data-i18n-placeholder="form_addr_ph"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block submit-btn" id="submitConsultationBtn">
+              <span data-i18n="form_submit_btn">फ्री सर्वे व कोटेशन रिक्वेस्ट भेजें</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <p class="form-privacy-note">
+              <i class="fa-solid fa-shield-halved"></i> <span data-i18n="form_privacy">आपकी जानकारी सुरक्षित है। UPNEDA अधिकृत वेंडर।</span>
+            </p>
+          </form>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Big Call to Action (CTA) Banner -->
+  <section class="cta-banner-section">
+    <div class="container">
+      <div class="cta-card">
+        <div class="cta-content">
+          <span class="cta-tag" data-i18n="cta_tag">GO SOLAR... GO GREEN...</span>
+          <h2 class="cta-headline" data-i18n="cta_headline">आज ही संपर्क करें और बिजली बिल की टेंशन हमेशा के लिए खत्म करें!</h2>
+          <p class="cta-desc" data-i18n="cta_desc">
+            सरकार की ₹1,08,000* तक की सब्सिडी का लाभ उठाएं। TATA, UTL व WAAREE के ओरिजिनल उपकरणों पर 25 साल की वारंटी।
+          </p>
+        </div>
+        <div class="cta-actions">
+          <a href="https://wa.me/910000000001" target="_blank" class="btn btn-light-cta">
+            <i class="fa-brands fa-whatsapp"></i> <span data-i18n="cta_wa_btn">व्हाट्सएप: 0000000001</span>
+          </a>
+          <a href="tel:0000000001" class="btn btn-outline-cta">
+            <i class="fa-solid fa-phone"></i> <span data-i18n="cta_call_btn">कॉल: 0000000001</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Footer -->
+  <footer class="main-footer">
+    <div class="container footer-container">
+      
+      <!-- Col 1: Brand & Bio -->
+      <div class="footer-col footer-col-brand">
+        <div class="footer-logo">
+          <svg class="brand-logo-svg footer-logo-svg" viewBox="0 0 156 53" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DEMO SOLAR LLP Logo">
+            <g transform="translate(2, 4)">
+              <circle cx="17" cy="14" r="6" fill="#f59e0b"/>
+              <circle cx="17" cy="14" r="4.2" fill="#fbbf24"/>
+              <polygon points="17,2 15.6,6 18.4,6" fill="#f59e0b"/>
+              <polygon points="6,8 10,9.5 8.5,11.8" fill="#f59e0b"/>
+              <polygon points="28,8 25.5,11.8 24,9.5" fill="#f59e0b"/>
+              <polygon points="7,20 31,17 27,31 2,31" fill="#0284c7" stroke="#ffffff" stroke-width="1.1" stroke-linejoin="round"/>
+              <line x1="14" y1="19.2" x2="9.5" y2="31" stroke="#ffffff" stroke-width="0.9"/>
+              <line x1="22.5" y1="18.1" x2="18.5" y2="31" stroke="#ffffff" stroke-width="0.9"/>
+              <line x1="5" y1="24.5" x2="29" y2="22.5" stroke="#ffffff" stroke-width="0.9"/>
+            </g>
+            <text x="38" y="34" font-family="'Outfit', 'Montserrat', 'Segoe UI', sans-serif" font-size="35" font-weight="900" fill="#ffffff" letter-spacing="-0.5px">DEMO</text>
+            <text x="39" y="49" font-family="'Outfit', 'Montserrat', 'Segoe UI', sans-serif" font-size="12" font-weight="800" fill="#4ade80" textLength="110" lengthAdjust="spacing">SOLAR LLP</text>
+          </svg>
+        </div>
+        <p class="footer-bio" data-i18n-html="footer_bio">
+          <strong>DEMO SOLAR LLP</strong> उत्तर प्रदेश नवीन एवं नवीकरणीय ऊर्जा विकास एजेंसी (UPNEDA) द्वारा अधिकृत सोलर वेंडर है। हम टाटा सोलर, यूटीएल सोलर और वारी सोलर के हाई-एफिशिएंसी पैनल्स, इनवर्टर्स और बैटरियां प्रदान करते हैं।
+        </p>
+        <div class="footer-contact-mini">
+          <p><i class="fa-solid fa-location-dot"></i> 123 Demo Street, Sample Nagar, Demo City - 100001</p>
+          <p><i class="fa-solid fa-phone"></i> +91 00000 00001 / 00000 00002</p>
+          <p><i class="fa-solid fa-envelope"></i> demo@example.com / info@example.com</p>
+          <p><i class="fa-solid fa-globe"></i> www.example.com</p>
+        </div>
+      </div>
+
+      <!-- Col 2: Quick Links -->
+      <div class="footer-col">
+        <h4 class="footer-heading" data-i18n="footer_links_title">प्रमुख लिंक्स</h4>
+        <ul class="footer-links">
+          <li><a href="#hero" data-i18n="nav_home">होम</a></li>
+          <li><a href="#products" data-i18n="nav_products">हमारे उत्पाद (Products)</a></li>
+          <li><a href="#benefits" data-i18n="nav_benefits">सोलर के लाभ (Benefits)</a></li>
+          <li><a href="#calculator" data-i18n="nav_calculator">सब्सिडी कैलकुलेटर (₹1,08,000)</a></li>
+          <li><a href="#about" data-i18n="nav_about">हमारे बारे में (About Us)</a></li>
+          <li><a href="#certifications" data-i18n="nav_certifications">प्रमाणपत्र व मान्यता</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">संपर्क करें (Contact Demo City Office)</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Office Location Map Box -->
+      <div class="footer-col footer-col-map">
+        <h4 class="footer-heading" data-i18n="footer_map_title">कार्यालय लोकेशन (Map)</h4>
+        
+        <a href="#contact" 
+           class="footer-map-card" 
+           id="footerMapCard"
+           title="डेमो ऑफिस लोकेशन देखें">
+          <div class="footer-map-wrapper footer-map-placeholder">
+            <div class="demo-map-inner">
+              <i class="fa-solid fa-map-location-dot"></i>
+              <strong>Demo Office Map Preview</strong>
+              <span>123 Demo Street, Sample Nagar, Demo City - 100001</span>
+            </div>
+          </div>
+          <div class="footer-map-meta">
+            <div class="footer-map-loc">
+              <i class="fa-solid fa-location-dot"></i>
+              <span data-i18n="footer_map_loc_text">123 डेमो स्ट्रीट, सैंपल नगर, डेमो सिटी - 100001</span>
+            </div>
+            <span class="footer-map-cta-hint">
+              <span data-i18n="footer_map_cta">मैप खोलें</span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </span>
+          </div>
+        </a>
+      </div>
+
+    </div>
+
+    <!-- Bottom Copyright Bar -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="copyright-text" data-i18n-html="footer_copy">
+          &copy; 2026 <strong>DEMO SOLAR LLP</strong>. सर्वाधिकार सुरक्षित। Clean Energy | Bright Future.
+        </p>
+        <div class="footer-bottom-links">
+          <a href="#" data-i18n="footer_link1">UPNEDA अधिकृत विक्रेता</a>
+          <a href="#" data-i18n="footer_link2">123 Demo Street, Demo City</a>
+          <a href="tel:0000000001">0000000001</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Mobile Quick Action Dock (Sticky Bottom on Phones) -->
+  <aside class="mobile-quick-dock" id="mobileQuickBar" aria-label="Quick Actions">
+    <div class="mobile-dock-inner">
+      <a href="tel:0000000001" class="dock-item-btn dock-call" id="dockCallBtn">
+        <i class="fa-solid fa-phone"></i>
+        <span data-i18n="mobile_call">कॉल करें</span>
+      </a>
+      <a href="https://wa.me/910000000001?text=Namaste%20Demo%20Solar,%20mujhe%20apne%20ghar%20ke%20liye%20solar%20system%20lagwana%20hai." target="_blank" class="dock-item-btn dock-wa" id="dockWaBtn">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span data-i18n="mobile_wa">WhatsApp</span>
+      </a>
+      <a href="#calculator" class="dock-item-btn dock-calc" id="dockCalcBtn">
+        <i class="fa-solid fa-calculator"></i>
+        <span data-i18n="mobile_calc">सब्सिडी चेक</span>
+      </a>
+      <a href="#contact" class="dock-item-btn dock-survey" id="dockSurveyBtn">
+        <i class="fa-solid fa-clipboard-check"></i>
+        <span data-i18n="mobile_survey">फ्री सर्वे</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Video Modal Overlay (for "How it works") -->
+  <div class="modal-overlay" id="videoModal">
+    <div class="modal-dialog video-modal-dialog">
+      <button class="modal-close-btn" id="closeVideoModal">&times;</button>
+      <div class="video-container">
+        <iframe id="videoIframe" src="" title="Solar Installation Process" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Easter Egg PIN Verification Modal -->
+  <div class="modal-overlay" id="adminPinModal" role="dialog" aria-modal="true" aria-labelledby="pinModalTitle">
+    <div class="modal-dialog pin-modal-dialog">
+      <button class="modal-close-btn" id="closePinModal" aria-label="Close PIN verification">&times;</button>
+      <div class="pin-modal-icon">
+        <i class="fa-solid fa-shield-halved"></i>
+      </div>
+      <h3 class="pin-modal-title" id="pinModalTitle" data-i18n="pin_modal_title">Demo Admin Access</h3>
+      <p class="pin-modal-sub" data-i18n="pin_modal_sub">कृपया अपना 4-अंकों का गुप्त सिक्योरिटी PIN दर्ज करें</p>
+
+      <!-- 4 PIN Indicator Boxes -->
+      <div class="pin-digits-wrap" id="pinDigitsWrap">
+        <div class="pin-digit-box" data-index="0">&bull;</div>
+        <div class="pin-digit-box" data-index="1">&bull;</div>
+        <div class="pin-digit-box" data-index="2">&bull;</div>
+        <div class="pin-digit-box" data-index="3">&bull;</div>
+      </div>
+
+      <div class="pin-error-text" id="pinErrorText"></div>
+
+      <!-- Touch-friendly Keypad -->
+      <div class="pin-keypad" id="pinKeypad">
+        <button type="button" class="keypad-btn" data-key="1">1</button>
+        <button type="button" class="keypad-btn" data-key="2">2</button>
+        <button type="button" class="keypad-btn" data-key="3">3</button>
+        <button type="button" class="keypad-btn" data-key="4">4</button>
+        <button type="button" class="keypad-btn" data-key="5">5</button>
+        <button type="button" class="keypad-btn" data-key="6">6</button>
+        <button type="button" class="keypad-btn" data-key="7">7</button>
+        <button type="button" class="keypad-btn" data-key="8">8</button>
+        <button type="button" class="keypad-btn" data-key="9">9</button>
+        <button type="button" class="keypad-btn key-clear" data-key="clear"><i class="fa-solid fa-rotate-left"></i></button>
+        <button type="button" class="keypad-btn" data-key="0">0</button>
+        <button type="button" class="keypad-btn key-backspace" data-key="backspace"><i class="fa-solid fa-delete-left"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Easter Egg Admin Dashboard Modal -->
+  <div class="modal-overlay" id="adminDashboardModal" role="dialog" aria-modal="true" aria-labelledby="adminDashTitle">
+    <div class="modal-dialog admin-dashboard-dialog">
+      <div class="admin-dash-header">
+        <div class="admin-dash-title" id="adminDashTitle">
+          <i class="fa-solid fa-solar-panel"></i>
+          <span data-i18n="admin_dash_title">DEMO SOLAR - Admin Control Portal</span>
+          <span class="admin-dash-badge" data-i18n="admin_easter_badge">EASTER EGG MODE</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 8px;">
+          <button type="button" class="admin-logout-btn" id="adminLogoutBtn" title="Lock Admin Session" style="background: rgba(255,255,255,0.18); border: 1px solid rgba(255,255,255,0.25); color: #ffffff; padding: 6px 12px; border-radius: 6px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+            <i class="fa-solid fa-lock"></i> <span data-i18n="admin_lock_btn">लॉक करें (Lock)</span>
+          </button>
+          <button class="admin-close-btn" id="closeAdminDashboard" aria-label="Close Admin Dashboard">&times;</button>
+        </div>
+      </div>
+
+      <!-- Tab Navigation -->
+      <div class="admin-tabs-nav">
+        <button type="button" class="admin-tab-btn active" data-tab="tab-add-project">
+          <i class="fa-solid fa-circle-plus"></i> <span data-i18n="admin_tab_add_project">नया प्रोजेक्ट जोड़ें</span>
+        </button>
+        <button type="button" class="admin-tab-btn" id="tabBtnManageProducts" data-tab="tab-manage-products">
+          <i class="fa-solid fa-boxes-stacked"></i> <span data-i18n="admin_tab_manage_products">उत्पाद प्रबंधन (Products)</span>
+        </button>
+        <button type="button" class="admin-tab-btn" data-tab="tab-subsidy-rates">
+          <i class="fa-solid fa-bolt"></i> <span data-i18n="admin_tab_subsidy">सब्सिडी व दरें (Rates)</span>
+        </button>
+        <button type="button" class="admin-tab-btn" data-tab="tab-leads">
+          <i class="fa-solid fa-users"></i> <span data-i18n="admin_tab_leads">कस्टमर इन्क्वायरी</span> (<span id="adminLeadsCount">0</span>)
+        </button>
+        <button type="button" class="admin-tab-btn" data-tab="tab-google-sheet">
+          <i class="fa-solid fa-table"></i> <span data-i18n="admin_tab_sheets">Google Sheet Sync</span>
+        </button>
+        <button type="button" class="admin-tab-btn" data-tab="tab-settings">
+          <i class="fa-solid fa-lock"></i> <span data-i18n="admin_tab_pin">PIN बदलें</span>
+        </button>
+      </div>
+
+      <div class="admin-dash-body">
+        
+        <!-- Tab 1: Add Installation Project -->
+        <div class="admin-tab-pane active" id="tab-add-project">
+          <form id="adminAddProjectForm">
+            <div class="admin-grid-2">
+              <div class="admin-form-group">
+                <label>प्रोजेक्ट टाइटल (Hindi) *</label>
+                <input type="text" id="projTitleHi" class="admin-input" placeholder="उदा. 5.5 kW रूफटॉप सोलर सिस्टम" required>
+              </div>
+              <div class="admin-form-group">
+                <label>Project Title (English) *</label>
+                <input type="text" id="projTitleEn" class="admin-input" placeholder="e.g. 5.5 kW Rooftop Solar System" required>
+              </div>
+            </div>
+
+            <div class="admin-grid-2">
+              <div class="admin-form-group">
+                <label>लोकेशन (Hindi) *</label>
+                <input type="text" id="projLocHi" class="admin-input" placeholder="उदा. डेमो कॉलोनी, डेमो सिटी" required>
+              </div>
+              <div class="admin-form-group">
+                <label>Location (English) *</label>
+                <input type="text" id="projLocEn" class="admin-input" placeholder="e.g. Demo Colony, Demo City" required>
+              </div>
+            </div>
+
+            <div class="admin-grid-2">
+              <div class="admin-form-group">
+                <label>सिस्टम क्षमता व ब्रांड (Capacity) *</label>
+                <input type="text" id="projCapacity" class="admin-input" placeholder="उदा. 5 kW On-Grid (Tata Solar)" required>
+              </div>
+              <div class="admin-form-group">
+                <label>कैटेगरी (Category) *</label>
+                <select id="projCategory" class="admin-input">
+                  <option value="residential">Residential (घरेलू)</option>
+                  <option value="commercial">Commercial (दुकान/प्रतिष्ठान)</option>
+                  <option value="industrial">Industrial (उद्योग/फैक्ट्री)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="admin-form-group">
+              <label>Google Drive इमेज शेयर लिंक (या Image URL) *</label>
+              <input type="url" id="projDriveUrl" class="admin-input" placeholder="https://drive.google.com/file/d/1AbCd.../view?usp=sharing" required>
+              <small style="color: #64748b; font-size: 0.78rem;">💡 गूगल ड्राइव में फोटो की Sharing को 'Anyone with the link' पर सेट करके लिंक यहाँ पेस्ट करें।</small>
+            </div>
+
+            <!-- Real-time Image Preview -->
+            <div class="admin-drive-preview-wrap">
+              <img id="adminPreviewImg" class="admin-drive-preview-img" alt="Google Drive Preview">
+              <div class="admin-preview-status" id="adminPreviewStatus">
+                <i class="fa-solid fa-image"></i> Google Drive लिंक पेस्ट करने पर यहाँ लाइव फोटो दिखेगी
+              </div>
+            </div>
+
+            <div class="admin-form-group" style="margin-top: 18px;">
+              <label>संक्षिप्त विवरण / हाइलाइट्स (Highlights) (वैकल्पिक)</label>
+              <input type="text" id="projHighlights" class="admin-input" placeholder="उदा. 10 बाइफेशियल पैनल्स, 100% बिजली बिल बचत">
+            </div>
+
+            <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px;">
+              <button type="submit" class="admin-btn-action btn-save">
+                <i class="fa-solid fa-cloud-arrow-up"></i> वेबसाइट पर प्रकाशित करें (Publish)
+              </button>
+            </div>
+          </form>
+
+          <hr style="margin: 30px 0; border: none; border-top: 1px solid #e2e8f0;">
+          <h4 style="margin-bottom: 12px; color: #0f172a;">वेबसाइट पर मौजूद कस्टम प्रोजेक्ट्स:</h4>
+          <div id="adminExistingProjectsList">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <!-- Tab: Manage Products (Add / Remove) -->
+        <div class="admin-tab-pane" id="tab-manage-products">
+          <form id="adminAddProductForm">
+            <h4 style="margin-bottom: 14px; color: #0f172a;" data-i18n="admin_prod_submit">नया प्रोडक्ट जोड़ें (Add Product)</h4>
+            <div class="admin-grid-2">
+              <div class="admin-form-group">
+                <label data-i18n="admin_prod_name_hi">प्रोडक्ट का नाम (हिन्दी) *</label>
+                <input type="text" id="adminProdNameHi" class="admin-input" placeholder="उदा. 550W बाइफेशियल सोलर पैनल" required>
+              </div>
+              <div class="admin-form-group">
+                <label data-i18n="admin_prod_name_en">Product Name (English) *</label>
+                <input type="text" id="adminProdNameEn" class="admin-input" placeholder="e.g. 550W Bifacial Solar Panel" required>
+              </div>
+            </div>
+
+            <div class="admin-grid-2">
+              <div class="admin-form-group">
+                <label data-i18n="admin_prod_brand">ब्रांड चुनें (Brand) *</label>
+                <select id="adminProdBrand" class="admin-input">
+                  <option value="TATA SOLAR">TATA SOLAR</option>
+                  <option value="UTL SOLAR">UTL SOLAR</option>
+                  <option value="WAAREE">WAAREE SOLAR</option>
+                  <option value="ADANI SOLAR">ADANI SOLAR</option>
+                  <option value="LOOM SOLAR">LOOM SOLAR</option>
+                  <option value="PREMIUM SOLAR">PREMIUM SOLAR</option>
+                </select>
+              </div>
+              <div class="admin-form-group">
+                <label data-i18n="admin_prod_cat">कैटेगरी (Category) *</label>
+                <select id="adminProdCategory" class="admin-input">
+                  <option value="panels">सोलर पैनल्स (Solar Panels)</option>
+                  <option value="inverters">सोलर इनवर्टर्स (Inverters)</option>
+                  <option value="batteries">सोलर बैटरियां (Batteries)</option>
+                  <option value="accessories">सोलर एक्सेसरीज (Accessories)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="admin-grid-2">
+              <div class="admin-form-group">
+                <label data-i18n="admin_prod_warranty">वारंटी (Warranty) *</label>
+                <input type="text" id="adminProdWarranty" class="admin-input" placeholder="उदा. 25 Year Performance Warranty" required>
+              </div>
+              <div class="admin-form-group">
+                <label data-i18n="admin_prod_drive">Google Drive इमेज लिंक (या Image URL) *</label>
+                <input type="url" id="adminProdDriveUrl" class="admin-input" placeholder="https://drive.google.com/file/d/.../view?usp=sharing" required>
+              </div>
+            </div>
+
+            <!-- Product Drive Preview Box -->
+            <div class="admin-drive-preview-wrap">
+              <img id="adminProdPreviewImg" class="admin-drive-preview-img" alt="Product Preview">
+              <div class="admin-preview-status" id="adminProdPreviewStatus">
+                <i class="fa-solid fa-image"></i> Google Drive लिंक पेस्ट करने पर यहाँ प्रोडक्ट फोटो दिखेगी
+              </div>
+            </div>
+
+            <div class="admin-form-group" style="margin-top: 14px;">
+              <label data-i18n="admin_prod_features">मुख्य विशेषताएं / फीचर्स (कॉमा लगाकर लिखें) *</label>
+              <textarea id="adminProdFeatures" class="admin-input" rows="2" placeholder="उदा. N-Type TOPCon सेल तकनीक, कम धूप में उच्च उत्पादन, एंटी-रिफ्लेक्टिव ग्लास" required></textarea>
+            </div>
+
+            <div class="admin-grid-2">
+              <div class="admin-form-group">
+                <label data-i18n="admin_prod_overview_hi">संक्षिप्त विवरण (हिन्दी)</label>
+                <input type="text" id="adminProdOverviewHi" class="admin-input" placeholder="उदा. उच्च दक्षता वाला सोलर पैनल...">
+              </div>
+              <div class="admin-form-group">
+                <label data-i18n="admin_prod_overview_en">Short Overview (English)</label>
+                <input type="text" id="adminProdOverviewEn" class="admin-input" placeholder="e.g. High efficiency mono perc module...">
+              </div>
+            </div>
+
+            <div style="display: flex; justify-content: flex-end; gap: 10px; margin-top: 15px;">
+              <button type="submit" class="admin-btn-action btn-save">
+                <i class="fa-solid fa-plus-circle"></i> <span data-i18n="admin_prod_submit">वेबसाइट पर प्रोडक्ट जोड़ें</span>
+              </button>
+            </div>
+          </form>
+
+          <hr style="margin: 25px 0; border: none; border-top: 1px solid #e2e8f0;">
+          
+          <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
+            <h4 style="margin: 0; color: #0f172a;" data-i18n="admin_existing_prods_title">वेबसाइट पर लाइव उत्पाद (Manage / Remove):</h4>
+            <button type="button" class="admin-btn-action" id="btnResetDefaultProds" style="background: #f1f5f9; color: #334155; font-size: 0.78rem; padding: 6px 12px;">
+              <i class="fa-solid fa-rotate-left"></i> <span data-i18n="admin_reset_defaults_btn">डिफ़ॉल्ट उत्पाद रीस्टोर करें</span>
+            </button>
+          </div>
+
+          <div id="adminExistingProductsList">
+            <!-- Populated dynamically with delete buttons -->
+          </div>
+        </div>
+
+        <!-- Tab 2: Subsidy & Rates -->
+        <div class="admin-tab-pane" id="tab-subsidy-rates">
+          <form id="adminSubsidyForm">
+            <p style="color: #475569; font-size: 0.88rem; margin-bottom: 16px;">
+              यहाँ से आप PM Surya Ghar योजना की सब्सिडी व सिस्टम रेट्स बदल सकते हैं। यह सीधे कैलकुलेटर पर लाइव लागू होगा:
+            </p>
+            <div class="admin-grid-2">
+              <div class="admin-form-group">
+                <label>1 kW Central Subsidy (केंद्र सरकार) (₹)</label>
+                <input type="number" id="sub1Kw" class="admin-input" value="33000">
+              </div>
+              <div class="admin-form-group">
+                <label>2 kW Central Subsidy (₹)</label>
+                <input type="number" id="sub2Kw" class="admin-input" value="66000">
+              </div>
+            </div>
+            <div class="admin-grid-2">
+              <div class="admin-form-group">
+                <label>3 kW+ Central Subsidy (₹)</label>
+                <input type="number" id="sub3Kw" class="admin-input" value="78000">
+              </div>
+              <div class="admin-form-group">
+                <label>UP State Additional Subsidy (राज्य सरकार) (₹)</label>
+                <input type="number" id="subUpState" class="admin-input" value="30000">
+              </div>
+            </div>
+            <div class="admin-form-group">
+              <label>औसत सोलर सिस्टम लागत प्रति kW (Approx. Cost per kW) (₹)</label>
+              <input type="number" id="ratePerKw" class="admin-input" value="55000">
+            </div>
+            <button type="submit" class="admin-btn-action btn-save">
+              <i class="fa-solid fa-floppy-disk"></i> दरें अपडेट करें (Save Rates)
+            </button>
+          </form>
+        </div>
+
+        <!-- Tab 3: Customer Leads -->
+        <div class="admin-tab-pane" id="tab-leads">
+          <div class="admin-leads-header">
+            <div>
+              <h4 style="margin: 0; color: #0f172a;">वेबसाइट से प्राप्त कस्टमर इन्क्वायरी</h4>
+              <p style="margin: 4px 0 0 0; color: #64748b; font-size: 0.8rem;">सभी ग्राहकों का डेटा यहाँ सुरक्षित है:</p>
+            </div>
+            <div style="display: flex; gap: 8px;">
+              <button type="button" class="admin-btn-action btn-export" id="btnExportLeads">
+                <i class="fa-solid fa-file-excel"></i> Export to Excel (CSV)
+              </button>
+              <button type="button" class="admin-btn-action btn-danger" id="btnClearLeads">
+                <i class="fa-solid fa-trash-can"></i> Clear Leads
+              </button>
+            </div>
+          </div>
+          <div class="admin-leads-table-wrap">
+            <table class="admin-leads-table">
+              <thead>
+                <tr>
+                  <th>दिनांक</th>
+                  <th>ग्राहक का नाम</th>
+                  <th>मोबाइल नंबर</th>
+                  <th>मासिक बिल / स्रोत</th>
+                  <th>एक्शन</th>
+                </tr>
+              </thead>
+              <tbody id="adminLeadsTableBody">
+                <!-- Populated dynamically -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Tab 4: Google Sheet Sync -->
+        <div class="admin-tab-pane" id="tab-google-sheet">
+          <div class="admin-form-group">
+            <label>Google Apps Script Web App URL</label>
+            <input type="url" id="googleSheetWebAppUrl" class="admin-input" placeholder="https://script.google.com/macros/s/.../exec">
+            <small style="color: #64748b; font-size: 0.8rem;">
+              यह URL डालने से नया प्रोजेक्ट और लीड्स सीधे आपकी Google Sheet में ऑटो-सिंक हो जाएंगे।
+            </small>
+          </div>
+          <button type="button" class="admin-btn-action btn-save" id="btnSaveSheetUrl">
+            <i class="fa-solid fa-check"></i> URL सेव करें
+          </button>
+          
+          <h4 style="margin-top: 25px; margin-bottom: 8px; color: #0f172a;">30 सेकंड में फ्री Google Sheet कैसे बनाएं:</h4>
+          <ol style="font-size: 0.85rem; color: #475569; padding-left: 20px; line-height: 1.6;">
+            <li>एक नया <strong>Google Sheets</strong> खोलें और नाम रखें <code>Demo_Solar_Data</code></li>
+            <li>शीर्ष मेनू से <strong>Extensions &gt; Apps Script</strong> पर क्लिक करें</li>
+            <li>नीचे दिया गया कोड कॉपी करके वहाँ पेस्ट करें और <strong>Deploy &gt; New deployment &gt; Web app (Anyone)</strong> चुनें</li>
+            <li>प्राप्त Web App URL को ऊपर बॉक्स में पेस्ट करके सेव कर दें!</li>
+          </ol>
+
+          <div class="admin-sheet-snippet">
+            <button type="button" class="admin-copy-code-btn" id="btnCopySheetCode">Copy Code</button>
+            <pre id="appsScriptCodeSnippet" style="margin: 0; white-space: pre-wrap;">
+function doPost(e) {
+  var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
+  var data = JSON.parse(e.postData.contents);
+  sheet.appendRow([new Date(), data.type, data.name || '', data.phone || '', data.title || '', data.location || '', data.driveUrl || '']);
+  return ContentService.createTextOutput(JSON.stringify({status: 'success'})).setMimeType(ContentService.MimeType.JSON);
+}
+            </pre>
+          </div>
+        </div>
+
+        <!-- Tab 5: Settings / PIN Change -->
+        <div class="admin-tab-pane" id="tab-settings">
+          <form id="adminChangePinForm" style="max-width: 360px;">
+            <div class="admin-form-group">
+              <label>वर्तमान 4-अंकों का PIN</label>
+              <input type="password" id="currentPinInput" class="admin-input" maxlength="4" required>
+            </div>
+            <div class="admin-form-group">
+              <label>नया 4-अंकों का PIN</label>
+              <input type="password" id="newPinInput" class="admin-input" maxlength="4" required>
+            </div>
+            <div class="admin-form-group">
+              <label>नया PIN दोबारा दर्ज करें</label>
+              <input type="password" id="confirmPinInput" class="admin-input" maxlength="4" required>
+            </div>
+            <button type="submit" class="admin-btn-action btn-save">
+              <i class="fa-solid fa-key"></i> नया PIN सुरक्षित करें
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notification" id="toastNotification">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toastMessage">धन्यवाद! आपकी रिक्वेस्ट प्राप्त हो गई है।</span>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to Top" title="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <a href="https://wa.me/910000000001?text=Namaste%20Demo%20Solar,%20mujhe%20apne%20ghar%20ke%20liye%20solar%20system%20lagwana%20hai." target="_blank" class="floating-whatsapp-btn" aria-label="WhatsApp 0000000001" title="WhatsApp 0000000001">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- JavaScript Dependencies -->
+  <script src="assets/js/i18n.js?v=3.6"></script>
+  <script src="assets/js/main.js?v=3.6"></script>
+</body>
+</html>
